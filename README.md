@@ -1,2 +1,19 @@
-# Hello-Github-Repository
-my-first-project
+# 我的编程学习之路
+
+## 关于我
+我是一名编程初学者。
+
+## 学习目标
+1. 学习编程基础
+2. 掌握 AI 辅助开发
+3. 独立开发网页软件
+4. 将自己的软件部署上线
+
+## 学习工具
+- GitHub
+- VS Code
+- Python
+- JavaScript
+
+## 最终目标
+开发属于自己的 AI 软件产品。
